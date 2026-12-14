@@ -1,3 +1,12 @@
+PyQt6
 pandas
 openpyxl
+psutil
 speedtest-cli
+
+# Optional (only required for the GUI Vision Scanner feature)
+opencv-python
+mss
+numpy
+pyautogui
+rapidocr-onnxruntime

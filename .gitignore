@@ -12,6 +12,13 @@ __pycache__/
 # VS Code settings
 .vscode/
 
-# Results / Excel files
+# Results, outputs & Excel files (keep bundled offline Flags_Cache)
 *.xlsx
 windscribe_speedtest_results.xlsx
+Windscribe_Outputs/*
+!Windscribe_Outputs/Flags_Cache/
+
+# Local development tools, backups & scratch files
+Patch_Backups/
+text_patch_backups/
+auto_patcher.py
